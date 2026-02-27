@@ -1,0 +1,36 @@
+body{
+color: rgb(22, 22, 22);
+font-size: 25x;
+font-family: Georgia, 'Times New Roman', Times, serif;
+background-color: rgb(91, 109, 90);
+
+}
+img{
+border-radius: 8px;
+display: block;
+margin: auto;
+border: 2px solid black;
+box-shadow: 5px 5px 10px rgb(100, 99, 99);
+}
+img01{
+    margin: auto;
+    display: block;
+    width: 40%;
+}
+img03{
+  
+    height: 30%;
+}
+img04{
+    width: 20%;
+    height: 20%;
+}
+ tabe{ 
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+table,hr,th,td{
+    border: 1px solid black;
+    padding: 8px; 
+    margin: auto;
+} 
